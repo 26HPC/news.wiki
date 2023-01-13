@@ -1,0 +1,163 @@
+{| class="wikitable"
+!'''#'''
+!'''Title'''
+!'''Date published'''
+!'''Progress'''
+!'''URL(s)'''
+!'''[Known] contributor(s)'''
+!'''Thumbnail'''
+!'''Primary Media'''
+!'''Secondary Media'''
+|-
+|1
+|Welcome to the Neumann News!
+|18 Mar 2022
+|Published
+|[https://stjohnneumannnews.wordpress.com/2022/03/18/welcome-to-the-neumann-news-%ef%bf%bc/ Wordpress]
+|
+| colspan="2" |img/Homepage of Original Wordpress site (as of 2022-12-18).png
+| rowspan="3" |N/A
+|-
+|2
+|Diocese Lifts Mask Mandate in Catholic Schools
+|18 Mar 2022
+|Published
+|[https://stjohnneumannnews.wordpress.com/2022/03/18/diocese-lifts-mask-mandate-in-catholic-schools/ Wordpress]
+|
+| colspan="2" |img/mask.jpg
+|-
+|3
+|Division at a Small Town Hospital
+|18 Mar 2022
+|Published
+|[https://stjohnneumannnews.wordpress.com/2022/03/18/division-at-a-small-town-hospital/ Wordpress]
+|
+| colspan="2" |img/Williamsport UPMC (2022-03).jpg
+|-
+|4
+|Key Club Hosting Electronics Recycling Day
+|21 Mar 2022
+|Published
+|[https://stjohnneumannnews.wordpress.com/2022/03/21/key-club-hosting-electronic-recycling-day/ Wordpress]
+|
+| colspan="2" |img/Recycled Electronics.jpg
+|img/key-club poster (2022-03).jpg
+|-
+|5
+|Knights Celebrate Wins On and Off the Court
+|22 Mar 2022
+|Published
+|[https://stjohnneumannnews.wordpress.com/2022/03/22/knights-celebrate-wins-on-and-off-the-court/ Wordpress]
+|
+| colspan="2" |img/knights (2022-03-22).jpg
+| rowspan="3" |N/A
+|-
+|6
+|Neumann Pride Is Undefeated
+|25 Mar 2022
+|Published
+|[https://stjohnneumannnews.wordpress.com/2022/03/25/neumann-pride-is-undefeated/ Wordpress]
+|
+| colspan="2" |img/knights (2022-03-25).jpg
+|-
+|7
+|School unites in solidarity with Ukraine
+|01 Apr 2022
+|Published
+|[https://stjohnneumannnews.wordpress.com/2022/04/01/school-unites-in-solidarity-with-ukraine/ Wordpress]
+|
+| colspan="2" |img/UA flag.png
+|-
+|8
+|Senior gives back to fire department for project
+|27 Apr 2022
+|Published
+|[https://stjohnneumannnews.wordpress.com/2022/04/27/senior-gives-back-to-fire-department-for-project/ Wordpress]
+|Hanief Clay
+| colspan="2" |img/Hanief Clay/Chief Hurne.jpg
+|img/Hanief Clay/fire fighter.jpg
+|-
+|9
+|Photos: Knights Welcome Year With Schoolwide Celebration
+|12 Sep 2022
+|Published
+|[https://stjohnneumannnews.wordpress.com/2022/09/12/knights-welcome-year-with-schoolwide-celebration/ Wordpress]
+|
+| colspan="2" |img/12 Sep 2022/0186.jpg
+|
+* img/12 Sep 2022/0191.jpeg
+* img/12 Sep 2022/0202.jpeg
+* img/12 Sep 2022/0210.jpeg
+* img/12 Sep 2022/0214.jpeg
+* img/12 Sep 2022/0220.jpeg
+* img/12 Sep 2022/0225.jpeg
+* img/12 Sep 2022/0227.jpeg
+* img/12 Sep 2022/0231.jpeg
+* img/12 Sep 2022/0241.jpeg
+* img/12 Sep 2022/0261.jpeg
+* img/12 Sep 2022/0236.jpeg
+* img/12 Sep 2022/0275.jpeg
+* img/12 Sep 2022/0282.jpeg
+|-
+|10
+|Knight’s Soccer Teams Celebrate Seniors
+|20 Oct 2022
+|Published
+|[https://stjohnneumannnews.wordpress.com/2022/10/20/knights-soccer-teams-celebrate-seniors/ Wordpress]
+|
+| colspan="2" |img/knights (20 Oct 2022).jpg
+|
+* img/knightsf (20 Oct 2022).jpg
+* img/knightsm (20 Oct 2022).jpg
+|-
+|11
+|SJNRA Senior Selected for Young Ambassador Program
+|26 Oct 2022
+|Published
+|[https://stjohnneumannnews.wordpress.com/2022/10/26/sjnra-senior-selected-for-young-ambassador-program/ Wordpress]
+|
+|img/Nixon Interview.jpg
+|''Iframe import of video from WBRE website''
+|img/young ambassador emblem.png
+|-
+|12
+|Bishop visits Neumann
+|27 Oct 2022
+|Published
+|[https://stjohnneumannnews.wordpress.com/2022/10/27/bishop-visits-neumann/ Wordpress]
+|
+| colspan="2" |img/Bishop Bambara.jpg
+| rowspan="2" |N/A
+|-
+|13
+|The news website of St. John Neumann Regional Academy
+|21 Dec 2022*
+|Published
+|[https://docs.google.com/document/d/1fCNzTlRegRrmmlVI8vQkoIZmyZaIZtzGi9_6OvAh1KE/edit?usp=sharing 13 Dec 2022; Journalism Project Index]
+|
+* Harrison Carnicom (writer)
+* Mr. Nolan, Marla Kramer (editor)
+| colspan="2" |img/vscode index-html.png
+|-
+|14
+|What Causes “Stuffy” Air, and Why it Matters
+|
+|Not Started
+|
+|Harrison Carnicom
+|
+|
+|
+|-
+|15
+|Neumann Knight crushes county scoring record
+|06 Jan 2023
+|Published
+|[https://stjohnneumannnews.wordpress.com/2023/01/06/neumann-knight-crushes-county-scoring-record/ Wordpress]
+|
+* Lucas Bower (writer)
+* Seth Nolan (co-writer & editor)
+* Harrison Carnicom, Nivea Sweeting, Jayda Sweeting (editor)
+| colspan="2" |img/Davion Hill (2023-01-09).JPG
+|N/A
+|}
