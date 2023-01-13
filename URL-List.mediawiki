@@ -1,0 +1,45 @@
+{| class="wikitable"
+!'''State'''
+!'''URL'''
+!'''Description'''
+|-
+|Active
+|https://www.sjnra.org/
+|School’s Official website
+|-
+|Active
+|https://mobile.twitter.com/sjnra1
+|School’s Twitter account
+|-
+|Active
+|https://mobile.twitter.com/sjnra
+|School’s Twitter account for boys’ basketball
+|-
+|Active
+|https://www.youtube.com/@sjnrastem8344
+|School’s YouTube channel for S.T.E.M.
+|-
+|Active
+|https://www.youtube.com/@sjnraknightlynews6599
+|Neumann News’s YouTube channel
+|-
+|Active
+|https://pin.it/53gzQLg
+|School’s Pinterest page
+|-
+|Active
+|https://stjohnneumannnews.wordpress.com/
+|Neumann News’s Wordpress blog
+|-
+|Active
+|https://www.instagram.com/neumann_news/
+|Neumann News’s Instagram account
+|-
+|Active
+|https://github.com/26HPC/news
+|Neumann News’s website (github repository)
+|-
+|Active
+|https://26hpc.github.io/news/
+|Neumann News’s website (deployed Github version for testing)
+|}
